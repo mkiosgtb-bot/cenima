@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Cinema | Book Tickets</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">GRAND<span>CINEMA</span></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Now Showing</a></li>
+                <li><a href="experiences.html">Halls &amp; Snacks</a></li>
+                <li><a href="booking.html" class="active">Book Tickets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="form-box">
+            <h2 class="section-title">Select Your Seats &amp; Showtime</h2>
+            
+            <div class="screen">Cinema Screen</div>
+
+            <div class="seats-grid">
+                <label class="seat-label"><input type="checkbox"><span class="seat-box">A1</span></label>
+                <label class="seat-label"><input type="checkbox"><span class="seat-box">A2</span></label>
+                <label class="seat-label"><input type="checkbox" checked><span class="seat-box">A3</span></label>
+                <label class="seat-label"><input type="checkbox"><span class="seat-box">A4</span></label>
+                <label class="seat-label"><input type="checkbox"><span class="seat-box">A5</span></label>
+                <label class="seat-label"><input type="checkbox"><span class="seat-box">A6</span></label>
+
+                <label class="seat-label"><input type="checkbox"><span class="seat-box">B1</span></label>
+                <label class="seat-label"><input type="checkbox"><span class="seat-box">B2</span></label>
+                <label class="seat-label"><input type="checkbox"><span class="seat-box">B3</span></label>
+                <label class="seat-label"><input type="checkbox"><span class="seat-box">B4</span></label>
+                <label class="seat-label"><input type="checkbox"><span class="seat-box">B5</span></label>
+                <label class="seat-label"><input type="checkbox"><span class="seat-box">B6</span></label>
+            </div>
+
+            <div class="seat-legend">
+                <div class="legend-item">
+                    <span class="legend-box legend-available"></span>
+                    <span>Available</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-box legend-selected"></span>
+                    <span>Selected</span>
+                </div>
+            </div>
+
+            <form action="thanks.html" method="get">
+                <div class="form-group">
+                    <label for="movie">Choose Movie</label>
+                    <select id="movie" name="movie" required>
+                        <option value="shadow">The Last Shadow (IMAX)</option>
+                        <option value="north">Legend of the North (VIP)</option>
+                        <option value="neon">Neon Nights (Standard)</option>
+                        <option value="midnight">Midnight Express (4DX)</option>
+                        <option value="blela">Belila Bazet Khales (Comedy)</option>
+                        <option value="khaly">Khaly Balak Men Nafsak (Comedy & Action)</option>
+                        <option value="azima">SHAMSHOUN & DALILA (Comdy & Action)</option>
+                        <option value="ard">Al Ard (Classic)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Choose Showtime</label>
+                    <select id="time" name="time" required>
+                        <option value="4pm">04:00 PM</option>
+                        <option value="8pm">08:00 PM</option>
+                        <option value="1130pm">11:30 PM</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="snack">Add Snack Combo (Optional)</label>
+                    <select id="snack" name="snack">
+                        <option value="none">No Snacks</option>
+                        <option value="popcorn">Classic Popcorn Combo (+$9.50)</option>
+                        <option value="nachos">Nachos &amp; Cheese Meal (+$11.00)</option>
+                        <option value="couples">Couples Sharing Box (+$16.50)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+20 100 000 0000" required>
+                </div>
+
+                <button type="submit" class="btn btn-full">Confirm &amp; Get Ticket</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Grand Cinema. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
